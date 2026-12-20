@@ -1,8 +1,8 @@
 # The Chair Is In Charge
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
-[![Python](https://img.shields.io/badge/python-3.13-green)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
+[![rank](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/Siriusbounty/ooo-chair-sirius-20261220/rank.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/leaderboard)
+[![reward](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/Siriusbounty/ooo-chair-sirius-20261220/reward.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
 
 Entry for **The Funniest One-Line Out-of-Office Auto-Reply** on make.fun:
 one hilarious away-message line, 200 characters or fewer, judged
